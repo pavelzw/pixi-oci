@@ -58,7 +58,7 @@ jobs:
           ref: ${{ needs.version.outputs.sha }}
           persist-credentials: false
       - name: Set up pixi
-        uses: prefix-dev/setup-pixi@ad1da6449d9e506fd127fd67ab2d054a769f6a94 # v0.11.2
+        uses: prefix-dev/setup-pixi@9936258fee697aff89b3fed6ca1f80a382ef694e # v0.11.3
       - name: Obtain crates.io token
         id: crates-io
         uses: rust-lang/crates-io-auth-action@3268eb413133e2960fa4ae0e963ca76380c54cd9 # v1.0.6
@@ -88,7 +88,7 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
-      - uses: taiki-e/install-action@1e29709c0ec63babbe8f266397a465f29a825f91 # v2.87.31
+      - uses: taiki-e/install-action@fe3acb53a98b62c772db35de75ce0e4595e7ca8c # v2.90.8
         with:
           tool: git-cliff@2.14.2
       - name: Determine the next version
@@ -103,7 +103,7 @@ jobs:
           echo "next=$next" >> "$GITHUB_OUTPUT"
       - name: Set up pixi
         if: steps.version.outputs.next
-        uses: prefix-dev/setup-pixi@ad1da6449d9e506fd127fd67ab2d054a769f6a94 # v0.11.2
+        uses: prefix-dev/setup-pixi@9936258fee697aff89b3fed6ca1f80a382ef694e # v0.11.3
       - name: Bump the version and update the changelog
         if: steps.version.outputs.next
         env:
@@ -128,7 +128,7 @@ jobs:
           identity: release
       - name: Open or update the release pull request
         if: steps.version.outputs.next
-        uses: peter-evans/create-pull-request@5f6978faf089d4d20b00c7766989d076bb2fc7f1 # v8.1.1
+        uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8.1.3
         with:
           token: ${{ steps.octo-sts.outputs.token }}
           branch: release
