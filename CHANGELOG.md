@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented in this file.
 
+## [0.1.5](https://github.com/pavelzw/pixi-oci/compare/v0.1.4...v0.1.5) - 2026-12-01
+
+### Build and CI
+
+- _(deps)_ Bump the gh-actions group with 4 updates ([#35](https://github.com/pavelzw/pixi-oci/pull/35))
+
 ## [0.1.4](https://github.com/pavelzw/pixi-oci/compare/v0.1.3...v0.1.4) - 2026-11-28
 
 ### Features
