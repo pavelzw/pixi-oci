@@ -41,7 +41,7 @@ flate2 = "1.1"
 futures = "0.3"
 indicatif = "0.18"
 liblzma = { version = "0.4", default-features = false, features = ["static"] }
-oci-client = { version = "0.18", default-features = false }
+oci-client = { version = "0.20", default-features = false }
 oci-spec = "0.10"
 ocidir = "0.9"
 rattler = { version = "0.55.9", default-features = false, features = [
@@ -78,7 +78,7 @@ toml = "1.2"
 url = "2"
 tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["env-filter"] }
-walkdir = "2.5"
+walkdir = "3.1"
 webpki-root-certs = "1.0"
 reqwest-retry = { version = "0.9", package = "astral-reqwest-retry" }
 docker_credential = "1.4.0"
